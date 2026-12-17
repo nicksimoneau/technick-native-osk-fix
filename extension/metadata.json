@@ -1,0 +1,9 @@
+{
+  "uuid": "native-osk-layout@technick.ca",
+  "name": "TechNick Native OSK Fix",
+  "description": "Clavier GNOME et mode compact pour ChatGPT",
+  "shell-version": [
+    "50"
+  ],
+  "version": 11
+}
