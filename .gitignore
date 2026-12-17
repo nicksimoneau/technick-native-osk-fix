@@ -1,0 +1,9 @@
+diagnostic.log
+*.log
+*.bak
+*.bak.*
+*.pyc
+__pycache__/
+*.technick-osk-original
+*.technick-osk-tmp
+.DS_Store
